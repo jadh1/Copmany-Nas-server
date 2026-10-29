@@ -1,0 +1,42 @@
+
+# Secrets and environment files — NEVER COMMIT
+.env
+*.env.local
+.env.*
+!.env.example
+
+# Private keys, certificates, and keystores
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+
+# TLS certificates and generated secrets
+letsencrypt/
+acme.json
+
+# Logs and infrastructure state
+*.log
+*.tfstate
+*.tfstate.*
+
+# Nextcloud data
+nextcloud/data/
+
+# Duplicati database
+duplicati/data/
+
+# AdGuard data
+adguard/data/
+
+# Dependencies and generated output
+node_modules/
+coverage/
+
+# Operating system files
+.DS_Store
+Thumbs.db
