@@ -361,3 +361,9 @@ Planned future capabilities (post live-host validation):
 ## License
 
 Confidential — Internal Company Use Only. All rights reserved.
+
+
+## Executive summary for portfolio readers
+
+This self-hosted enterprise collaboration project combines Nextcloud file sharing and ONLYOFFICE document editing with containerized services, controlled administrative access, storage preflight checks and deployment automation. It illustrates private file collaboration, operational reliability and infrastructure integration. Planned capabilities remain distinguished from existing capabilities in the architecture and operational documentation above.
+
